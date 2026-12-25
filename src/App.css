@@ -1,0 +1,9 @@
+.app-shell {
+  position: relative;
+  min-height: 100svh;
+}
+
+.main-flow {
+  position: relative;
+  z-index: 2;
+}
